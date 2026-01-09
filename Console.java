@@ -9,13 +9,14 @@ public class Console {
     }
 
     public static float readInput(String prompt, float lowLimit, float highLimit, String errorMessage) {
+        float input = -1;
         while (true) {
             System.out.print(prompt);
 
             try {
                 input = scanner.nextFloat();
 
-                if (input >= highLimit && input <= lowLimit)
+                if (input <= highLimit && input >= lowLimit)
                     break;
 
                 System.out.print(errorMessage);
